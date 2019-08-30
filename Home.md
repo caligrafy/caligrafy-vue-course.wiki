@@ -16,7 +16,7 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
 
 2. **Vue JS in Caligrafy**
     > + [Lecture 6: Understanding the flow of information](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.1-Lecture-6:-Understanding-the-flow-of-information)
-    > + [Lecture 7: Understanding the Caligrafy structure]()
+    > + [Lecture 7: Understanding the Caligrafy structure](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.2-Lecture-7:-Understanding-the-structure)
     > + [Lecture 8: Data Routes and Page Routes]()
     > + [Lecture 9: Requests from Vue JS]()
 

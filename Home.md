@@ -5,3 +5,26 @@
 
 Caligrafy is a modern MVC framework that leverages the powerful technologies that fuel each of the M (Model), the V (View) and the C (Controller). Vue JS is a modern and progressive Javascript framework that has been built from the ground up just like Caligrafy. Vue JS empowers you to create powerful and sophisticated Views. This framework integrates seamlessly with Vue JS to combine the best of PHP with the best of JS.  This is an outstanding course that will show you how to bridge the power of server-side frameworks such as Caligrafy with the sophistication of client-side frameworks such as Vue JS to create delightful web experiences.
 
+## Lectures
+
+1. **Getting Started with Caligrafy**
+    > + [Lecture 1: Welcome to the course]()
+    > + [Lecture 2: Installation and Basics of the MVC framework]()
+    > + [Lecture 3: Routes, Requests and Controllers]()
+    > + [Lecture 4: Models]()
+    > + [Lecture 5: REST-ful API]()
+
+2. **Vue JS in Caligrafy**
+    > + [Lecture 6: Understanding the flow of information]()
+    > + [Lecture 7: Understanding the Caligrafy structure]()
+    > + [Lecture 8: Data Routes and Page Routes]()
+    > + [Lecture 9: Requests from Vue JS]()
+
+3. **Building a User Experience with Vue JS**
+    > + [Lecture 10: Building Forms with Vue JS]()
+    > + [Lecture 11: Validations]
+    > + [Lecture 12: Adding delight]
+
+4. **Wrap Up**
+    > + [Lecture 13: Course summary and final thoughts]()
+

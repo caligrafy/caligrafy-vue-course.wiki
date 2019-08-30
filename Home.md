@@ -26,5 +26,5 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
     > + [Lecture 12: Adding delight](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.7-Lecture-12:-Adding-Delight)
 
 4. **Wrap Up**
-    > + [Lecture 13: Course summary and final thoughts]()
+    > + [Lecture 13: Course summary and final thoughts](https://github.com/caligrafy/caligrafy-vue-course/wiki/3.1-Lecture-13:-Course-summary-and-final-thoughts)
 

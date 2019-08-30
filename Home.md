@@ -11,7 +11,7 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
     > + [Lecture 1: Welcome to the course](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.1-Lecture-1---Welcome-to-the-course)
     > + [Lecture 2: Installation and Basics of the MVC framework](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.2-Lecture-2:-Installation-and-Basics-of-the-MVC-framework)
     > + [Lecture 3: Routes, Requests and Controllers](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.3-Routes,-Request-and-Controllers)
-    > + [Lecture 4: Models]()
+    > + [Lecture 4: Database and Models](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.4-Database-and-Models)
     > + [Lecture 5: REST-ful API]()
 
 2. **Vue JS in Caligrafy**

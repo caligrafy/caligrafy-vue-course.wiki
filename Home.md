@@ -10,9 +10,9 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
 1. **Getting Started with Caligrafy**
     > + [Lecture 1: Welcome to the course](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.1-Lecture-1---Welcome-to-the-course)
     > + [Lecture 2: Installation and Basics of the MVC framework](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.2-Lecture-2:-Installation-and-Basics-of-the-MVC-framework)
-    > + [Lecture 3: Routes, Requests and Controllers](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.3-Lecture 3:-Routes,-Request-and-Controllers)
-    > + [Lecture 4: Database and Models](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.4-Lecture 4:-Database-and-Models)
-    > + [Lecture 5: REST-ful API](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.5-Lecture 5:-REST-ful-APIs)
+    > + [Lecture 3: Routes, Requests and Controllers](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.3-Lecture-3:-Routes,-Request-and-Controllers)
+    > + [Lecture 4: Database and Models](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.4-Lecture-4:-Database-and-Models)
+    > + [Lecture 5: REST-ful API](https://github.com/caligrafy/caligrafy-vue-course/wiki/1.5-Lecture-5:-REST-ful-APIs)
 
 2. **Vue JS in Caligrafy**
     > + [Lecture 6: Understanding the flow of information](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.1-Lecture-6:-Understanding-the-flow-of-information)

@@ -19,7 +19,7 @@
 > + **facebook Caligrafy Group:** Joining our Caligrafy group on facebook gives you more ways to interact with the community and to share success stories. [Join our facebook group](https://www.facebook.com/groups/caligrafy/)
 
 ## Installation
-+ Pull the code from github
++ Pull the code from the Caligrafy official github [here](https://github.com/DoryAzar/caligrafy)
 + create a .env file by copying the example `cp .env.example .env`
 + Change the values in .env file to match your local or production server settings
 + run `composer install` to get all the dependencies needed

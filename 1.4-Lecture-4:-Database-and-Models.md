@@ -97,6 +97,9 @@ class BookController extends Controller {
    {
       $this->associate('Book', 'books'); // associate the controller with a model and a table 
 
+      // the controller could act on the model using the model property
+      dump($this->model);
+
    }
 }
 ```

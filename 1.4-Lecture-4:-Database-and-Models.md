@@ -85,7 +85,7 @@ class Book extends Model {
 The `Model` class exists in the context of a `Controller`. In other words, you can interface with a model from within a `Controller`.
 
 ### Instantiating a Model
-In order to instantiate the model that was created in the previous section, it needs to be done from the controller. The `Model` constructor takes a database `table` as an argument. In the absence of such an argument the model is not associated with a table. The association needs to be done at some point but does not need to be done upon instantiation.
+In order to instantiate the model that was created in the previous section, it needs to be done from the controller by associating the controller with the model and its respective table.
 
 ```php
 /* Notice that this needs to be done in the Controller */
@@ -95,11 +95,7 @@ use Caligrafy\Controller;
 class BookController extends Controller {
    public function index()
    {
-       $books = new Book('books'); // associates the book model with its equivalent database table
-       
-       /* Alternative */
-       $books = new Book(); // instantiates the model
-       $books->associate('books'); // associates with the equivalent database table at a later time
+      $this->associate('Book', 'books'); // associate the controller with a model and a table 
 
    }
 }

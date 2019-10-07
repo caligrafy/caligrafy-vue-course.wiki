@@ -9,8 +9,7 @@ In the `Routing` section, we explained how this framework deeply relies on such 
 The most effective way to test the API is to use a service like [Postman](https://www.getpostman.com/). Postman is a great tool that allows to create `GET`, `POST`, `PUT` and `DELETE` requests without any extra coding.
 We will use the example of the book application throughout.
 
-**1. API Authorization:** API access must have be authorized
-The purpose of an API is open up your services for third-parties to use them. There needs to be a way in your RESt-API to provide authorization for access. Caligrafy does this for you in a seamless way. By providing you with the tools to generate API tokens that sign all HTTP requests to your server even if you want your services to be openly accessible to any party.
+**1. API Authorization:** API access must be authorized. The purpose of an API is to open up your services for third-parties to use them. There needs to be a way in your RESt-API to provide authorization for access. Caligrafy does this for you in a seamless way. By providing you with the tools to generate API tokens that sign all HTTP requests to your server even if you want your services to be openly accessible to any party.
 
 + Single API key for public use
 Caligrafy provides you with an easy way to generate an APP_KEY and an API_KEY from the terminal using Caligrafer.

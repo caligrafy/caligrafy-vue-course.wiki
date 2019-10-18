@@ -333,10 +333,11 @@ class UserController extends Controller {
     public function getAccounts() 
     {
         $this->associate('User', 'users'); // create the association
-        $accounts = $this->find(1)->accounts(); // returns all accounts for user with id 1
+        $user = $this->find(1);
+        $accounts = $user->accounts(); // returns all accounts for user with id 1
 
         // Alternatively, you can use the pivot property to access all the pivots associated with a user
-        $accounts = $this->find(1)->pivot->accounts->all; // returns all accounts for user with id 1
+        $accounts = $user->pivot->accounts->all; // returns all accounts for user with id 1
     }
 }
 ```

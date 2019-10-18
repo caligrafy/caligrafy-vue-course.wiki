@@ -136,10 +136,16 @@ public function belongsToMany($modelName, $joinedTableName, $foreignKeyLocal = n
 
 ```
 
-# Relationships
-
 In relational databases, tables are related to one another. There are several types of relationships that can be defined. This framework makes it easy to define and use relationships without having to write extensive code.
 There are 3 types of relationships defined in this framework: `One-to-One`, `One-to-Many` and `Many-to-Many`.
+
+<br/>
+
+> #### ![](https://github.com/DoryAzar/mvc/blob/master/public/images/resources/play.png) [Relationships](https://www.youtube.com/watch?v=o6knV88iCkw&list=PLsJG81fLk3_UNfTuqjCbcz1S_xbram35e)
+>
+> In this video, we will learn how to define one-to-one, one-to-many and many-to-many relationships among models in Caligrafy.
+
+<br/>
 
 ## <a name="onetoone"></a>One-To-One Relationship
 
@@ -197,9 +203,12 @@ After the relationship has been defined in the respective models, making use of 
 use Caligrafy\Controller;
 
 class UserController extends Controller {
-
-    // Assuming $user has been created
-    $account = $user->find(1)->account(); // returns account for user with id 1
+    
+    public function getAccount() 
+    {
+        $this->associate('User', 'users'); // create the association
+        $account = $this->find(1)->account(); // returns account for user with id 1
+    }
 }
 ```
 ## <a name="onetomany"></a>One-To-Many Relationship
@@ -230,7 +239,7 @@ class User extends Model {
 }
 ```
 ### Inverse Relationship
-In the `Account` model, the account belongs to one `User`. You will need to define a `hasOne` or a `belongsTo` relationship.
+In the `Account` model, the account belongs to one `User`. You will need to define a `belongsTo` or the `hasOne` relationship.
 ```php
 use Caligrafy\Model;
 
@@ -258,8 +267,11 @@ use Caligrafy\Controller;
 
 class UserController extends Controller {
 
-    // Assuming $user has been created
-    $accounts = $user->find(1)->accounts(); // returns an Array of Accounts of all the accounts associated to user 1
+    public function getAccounts() 
+    {
+        $this->associate('User', 'users'); // create the association
+        $accounts = $this->find(1)->accounts(); // returns accounts for user with id 1
+    }
 }
 ```
 ## <a name="manytomany"></a>Many-to-Many Relationship
@@ -318,12 +330,14 @@ use Caligrafy\Controller;
 
 class UserController extends Controller {
 
-    // Assuming $user has been created
-    $accounts = $user->find(1)->accounts(); // returns an Array of Accounts of all the accounts associated to user 1
+    public function getAccounts() 
+    {
+        $this->associate('User', 'users'); // create the association
+        $accounts = $this->find(1)->accounts(); // returns all accounts for user with id 1
 
-    // You could also use the pivot property to access all the pivots associated with User
-    $accounts = $user->find(1)->pivot->accounts->all; // returns an Array of Accounts of all the accounts associated to user 1
-
+        // Alternatively, you can use the pivot property to access all the pivots associated with a user
+        $accounts = $this->find(1)->pivot->accounts->all; // returns all accounts for user with id 1
+    }
 }
 ```
 
@@ -341,5 +355,21 @@ public function belongsTo($modelName, $joinedTableName, $foreignKey = null, $loc
 
 // Many-to-Many relationship in both directions
 public function belongsToMany($modelName, $joinedTableName, $foreignKeyLocal = null, $foreignKeyJoin = null)
+
+```
+## <a name="methods"></a>Model Methods
+The core `Model` class comes prepackaged with a set of properties and methods that help establish the relationships and interfacing with joined tables.
+```php
+// One-to-One relationship 
+public function hasOne($modelName, $joinedTableName, $foreignKey = null, $localKey = null)
+
+// One-to-Many relationship
+public function hasMany($modelName, $joinedTableName, $foreignKey = null, $localKey = null)
+public function belongsTo($modelName, $joinedTableName, $foreignKey = null, $localKey = null)
+
+// Many-to-Many relationship in both directions
+public function belongsToMany($modelName, $joinedTableName, $foreignKeyLocal = null, $foreignKeyJoin = null)
+public function attach($joinedTableName, $id) // attaches an ID to a joined many-to-many table
+public function detach($joinedTableName, $id) // detaches and ID from a joined many-to-many table 
 
 ```

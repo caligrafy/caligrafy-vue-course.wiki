@@ -1,5 +1,5 @@
 > ## Requirements
-> + PHP > 7.0
+> + PHP > 7.2
 > + A server already installed locally
 > + MySql > 5.6
 

@@ -18,10 +18,9 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
     > + [Lecture 6: Understanding the flow of information](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.1-Lecture-6:-Understanding-the-flow-of-information)
     > + [Lecture 7: Understanding the Caligrafy structure](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.2-Lecture-7:-Understanding-the-structure)
     > + [Lecture 8: Data Routes and Page Routes](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.3-Lecture-8:-Data-Routes-and-Page-Routes)
-    > + [Lecture 9: Requests from Vue JS](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.4-Lecture-9:-Requests-from-Vue-JS)
 
 3. **Building a User Experience with Vue JS**
-    > + [Lecture 10: Building Forms with Vue JS](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.5-Lecture-10:-Building-Forms-with-Vue-JS)
+    > + Lecture 9: [Building Forms](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.5-Lecture-10:-Building-Forms-with-Vue-JS) & [Requests](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.4-Lecture-9:-Requests-from-Vue-JS)
     > + [Lecture 11: Validations](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.6-Lecture-11:-Validations)
     > + [Lecture 12: Adding delight](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.7-Lecture-12:-Adding-Delight)
 

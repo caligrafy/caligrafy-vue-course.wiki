@@ -22,7 +22,7 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
 3. **Building a User Experience with Vue JS**
     > + Lecture 9: [Building Forms](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.5-Lecture-10:-Building-Forms-with-Vue-JS) & [Requests](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.4-Lecture-9:-Requests-from-Vue-JS)
     > + [Lecture 10: Validations](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.6-Lecture-11:-Validations)
-    > + [Lecture 11: Adding delight](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.7-Lecture-12:-Adding-Delight)
+    > + [Lecture 11: Components](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.7-Lecture-12:-Adding-Delight)
 
 4. **Wrap Up**
     > + [Lecture 12: Course summary and final thoughts]

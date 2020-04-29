@@ -1,7 +1,9 @@
 > ## Requirements
 > + PHP > 7.2
-> + A server already installed locally
 > + MySql > 5.6
+> + A Apache/MySql/PHP server already installed locally
+> + Git and Composer
+> + curl, mbstring, openssl, mcrypt and headers modules must be enabled in your servers
 
 <br/>
 

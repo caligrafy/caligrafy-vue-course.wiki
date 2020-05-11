@@ -21,7 +21,7 @@
 > + **facebook Caligrafy Group:** Joining our Caligrafy group on facebook gives you more ways to interact with the community and to share success stories. [Join our facebook group](https://www.facebook.com/groups/caligrafy/)
 
 ## Quick Installation
-+ Pull the code from github
++ Pull the code from the Caligrafy official github [here](https://github.com/DoryAzar/caligrafy)
 + run `composer install` to get all the dependencies needed
 + run `php caligrafer.php initialize` from the terminal to initialize the framework. Alternatively, you can also run `.bin/caligrafer initialize`
 + You are good to go!

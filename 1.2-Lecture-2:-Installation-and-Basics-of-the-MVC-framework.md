@@ -21,14 +21,16 @@
 > + **facebook Caligrafy Group:** Joining our Caligrafy group on facebook gives you more ways to interact with the community and to share success stories. [Join our facebook group](https://www.facebook.com/groups/caligrafy/)
 
 ## Quick Installation
-+ Pull the code from the Caligrafy official github [here](https://github.com/DoryAzar/caligrafy)
++ Pull the code from the Caligrafy official github by typing the following command in the terminal:
+`git clone git@github.com:DoryAzar/caligrafy.git <optional: different folder_name>`
 + run `composer install` to get all the dependencies needed
 + run `php caligrafer.php initialize` from the terminal to initialize the framework. Alternatively, you can also run `.bin/caligrafer initialize`
 + You are good to go!
 + If the quick installation does not complete successfully, proceed with the manual installation
 
 ## Manual Installation
-+ Pull the code from the Caligrafy official github [here](https://github.com/DoryAzar/caligrafy)
++ Pull the code from the Caligrafy official github by typing the following command in the terminal:
+`git clone git@github.com:DoryAzar/caligrafy.git <optional: different folder_name>`
 + create a .env file by copying the example `cp .env.example .env`
 + Change the values in .env file to match your local or production server settings
 + run `composer install` to get all the dependencies needed

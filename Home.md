@@ -15,7 +15,7 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
     > + [Lecture 5: REST-ful API](https://github.com/caligrafy/caligrafy-quill/wiki/9.-Helpers-,-Forms-&-REST-API#restapi)
 
 2. **Vue JS in Caligrafy**
-    > + [Lecture 6: Understanding the flow of information](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.1-Lecture-6:-Understanding-the-flow-of-information)
+    > + [Lecture 6: Understanding the flow of information](https://github.com/caligrafy/caligrafy-quill/wiki/9.7-Understanding-the-flow-of-information)
     > + [Lecture 7: Understanding the Caligrafy structure](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.2-Lecture-7:-Understanding-the-structure)
     > + [Lecture 8: Data Routes and Page Routes](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.3-Lecture-8:-Data-Routes-and-Page-Routes)
 

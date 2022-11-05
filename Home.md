@@ -16,15 +16,13 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
     > + Lecture 4: [Database Models](https://github.com/caligrafy/caligrafy-quill/wiki/4.-Models) and [Relationships](https://github.com/caligrafy/caligrafy-quill/wiki/5.-Relationships)
     > + [Lecture 5: REST-ful API](https://github.com/caligrafy/caligrafy-quill/wiki/9.-Helpers-,-Forms-&-REST-API#restapi)
 
-3. **Building the User Interface with Vue.js library**
-
-    > + [Lecture 6: Understanding the flow of information](https://github.com/caligrafy/caligrafy-quill/wiki/9.7-Understanding-the-flow-of-information)
-    > + [Lecture 7: Understanding the Caligrafy structure](https://github.com/caligrafy/caligrafy-quill/wiki/9.7.1-Understanding-the-structure)
-    > + [Lecture 8: Data Routes and Page Routes](https://github.com/caligrafy/caligrafy-quill/wiki/9.7.2-Routes)
-    > + [Lecture 9: Components](https://github.com/caligrafy/caligrafy-vue-course/wiki/2.7-Lecture-11:-Components)
-
-
+3. **Building basic applications with Vue.js as library**
+    > + [Lecture 6: Vue.js as a library](https://github.com/caligrafy/caligrafy-quill/wiki/9.7.0-Setting-up-Vue.js-as-a-library)
+    > + [Lecture 7: Power your user interface with Vue.js](https://vuejs.org/guide/essentials/application.html)
+    > + [Lecture 8: Optimize your user interface with Vue Components](https://github.com/caligrafy/caligrafy-quill/wiki/9.7.6-Components)
+    > + [Lecture 9: Scale your application with the Caligrafy Vue framework](https://github.com/caligrafy/caligrafy-quill/wiki/9.8.1---Setting-up-the-Vue-application)
+    > + [Lecture 10: Creating Single File Components](https://github.com/caligrafy/caligrafy-quill/wiki/9.8.3-Single-File-Components)
 
 4. **Wrap Up**
-    > + [Lecture 12: Course summary and final thoughts]
+    > + [Lecture 11: Course summary and final thoughts]
 
